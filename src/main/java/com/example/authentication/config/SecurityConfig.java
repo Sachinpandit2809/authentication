@@ -23,7 +23,7 @@ public class SecurityConfig {
     @Bean
     public SecurityFilterChain securityFilterChain(
             HttpSecurity http,
-            com.test.learning_backend.security.JwtAuthenticationFilter jwtAuthenticationFilter
+            com.example.authentication.security.JwtAuthenticationFilter jwtAuthenticationFilter
     ) throws Exception {
 
         http

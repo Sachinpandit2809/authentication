@@ -7,10 +7,10 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.test.learning_backend.dto.AuthResponse;
-import com.test.learning_backend.dto.LoginRequest;
-import com.test.learning_backend.dto.SignupRequest;
-import com.test.learning_backend.services.AuthService;
+import com.example.authentication.dto.AuthResponse;
+import com.example.authentication.dto.LoginRequest;
+import com.example.authentication.dto.SignupRequest;
+import com.example.authentication.services.AuthService;
 
 import jakarta.validation.Valid;
 
