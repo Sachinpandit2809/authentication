@@ -1,0 +1,29 @@
+product
+
+post - http://localhost:8080/api/products
+    add token in bearer Token field -> eyJhbGciOiJIUzI1NiJ9.
+    eyJzdWIiOiJzYWNoaW5AZ21haWwuY29tIiwiaWF0IjoxNzk2MzI0MTA0LCJleHAiOjE3OTYzMjc3MDR9.
+    jHkrwTrUtLJe5a-9EeU_-KuBdjWL2mFbtrK00f2_XY4
+
+        {
+          "name": "Jacket",
+          "price": 550.00,
+          "description": "Leather jacket"
+        }
+get - http://localhost:8080/api/products
+
+Auth-
+
+login- http://localhost:8080/api/auth/login
+    {
+
+        "email": "sachin@gmail.com",
+        "password": "12345678"
+    }
+
+signup - http://localhost:8080/api/auth/signup
+    {
+        "name": "Sachin",
+        "email": "sachin@gmail.com",
+        "password": "12345678"
+    }
